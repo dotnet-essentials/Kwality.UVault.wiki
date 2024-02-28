@@ -1,1 +1,1 @@
-_Kwality.UVault_ is a comprehensive set of .NET libraries meticulously crafted for efficient user and application management operations within .NET applications. This technical documentation outlines the key features and compatibility details of UVault.
+UVault constitutes a set of .NET libraries explicitly crafted to facilitate the execution of user and application management operations within .NET applications. Compatibility extends to the following platforms:
