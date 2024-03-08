@@ -1,4 +1,4 @@
-# Key(s)
+# Unique identifier
 
 In UVault, a key serves as a unique identifier to distinguish entities within a persistent store, encompassing users, clients, applications, and other pertinent elements. The type of key employed can vary based on the specific implementation adopted by different stores.
 
