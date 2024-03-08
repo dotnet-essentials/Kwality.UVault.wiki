@@ -1,0 +1,3 @@
+UVault functions as a wrapper around a persistence store, such as a database or Auth0, where user data, clients, grants, etc., are stored. The design of UVault offers the flexibility to dynamically specify the persistence store at runtime. This feature simplifies the process of transitioning between different stores based on the operational environment.
+
+This design significantly streamlines the development process by enabling developers to focus on their business logic rather than expending effort on creating and maintaining logic for communication with storage providers. UVault is equipped with default stores, further enhancing its ease of use.
